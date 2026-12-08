@@ -1,0 +1,4 @@
+LIBRARY DDI
+EXPORTS
+DrvEnableDriver @1
+DrvGetMasks @2
